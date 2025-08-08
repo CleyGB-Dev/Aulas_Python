@@ -1,0 +1,7 @@
+n1 = float(input('Digite um valor: '))
+desc = n1 - (n1 * 15 / 100)
+acresc = n1 + (n1 * 25 / 100)
+liquida = n1 - (n1 * 50 / 100)
+print('O seu valor com um desconto de 15% é: {}'.format(desc))
+print('O seu valor com um acréscimo de 25% é: {}'.format(acresc))
+print('O seu valor com uma liquidação de 50% é: {}'.format(liquida))
